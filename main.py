@@ -1,5 +1,5 @@
 import subprocess, sys, importlib.util
-
+ 
 REQUIRED = {"cv2":"opencv-python","numpy":"numpy","mediapipe":"mediapipe"}
 
 def _auto_install():
